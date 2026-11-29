@@ -1,18 +1,18 @@
 # 応募系まとめ（オーディション・公募・コンテスト・キャンペーン）
 
-これまでに紹介した応募系の案件を、ジャンル別・締切順にまとめた一覧です。全 **324件**、すべて公式ページ等へのリンク付き。
+これまでに紹介した応募系の案件を、ジャンル別・締切順にまとめた一覧です。全 **329件**、すべて公式ページ等へのリンク付き。
 
-状態は **2026年11月28日時点** のものです（受付中 211件／本日締切 1件／募集開始前 13件／継続中 1件／終了 98件／その他 0件）。締切や応募条件は変わることがあるので、応募前にリンク先で最新情報をご確認ください。
+状態は **2026年11月29日時点** のものです（受付中 214件／本日締切 1件／募集開始前 13件／継続中 1件／終了 99件／その他 0件）。締切や応募条件は変わることがあるので、応募前にリンク先で最新情報をご確認ください。
 
 ## ジャンル一覧
 
 - 音楽オーディション・出演者募集（64件）
 - 作曲・楽曲コンペ（21件）
-- 小説・物語（97件）
-- AIクリエイター（18件）
-- インディーゲーム（13件）
-- 懸賞・キャンペーン・その他（82件）
-- キャラクター（29件）
+- 小説・物語（98件）
+- AIクリエイター（19件）
+- インディーゲーム（14件）
+- 懸賞・キャンペーン・その他（83件）
+- キャラクター（30件）
 
 
 ## 音楽オーディション・出演者募集
@@ -39,8 +39,8 @@
 | 2026年11月21日 | [Xector1 顔出しなしOKアーティストオーディション2026](https://www.xector1.com/videooffaudition) | Xector1 Production | 終了 |
 | 2026年11月23日 | [『D4DJ』新ユニットメンバーオーディション](https://mixch.tv/p/9xo6czll) | 株式会社スレイプニル／BADKNee | 終了 |
 | 2026年11月24日 | [LUE｜LUE 初期メンバーオーディション](https://kyampus.me/AU-2026-11-02-351) | BLINK PRODUCTION | 終了 |
-| 2026年11月28日 | [せくたーわん 新人VSinger所属オーディション](https://www.xector1.com/vtuberaudition) | Xector1 Production | 本日締切 |
-| 2026年11月29日 | [TOKYO MX2『きらめき放送局』EDテーマオーディション](https://music-audition.net/audition/20870/) | きらめき放送局（Mudia投票審査） | 受付中 |
+| 2026年11月28日 | [せくたーわん 新人VSinger所属オーディション](https://www.xector1.com/vtuberaudition) | Xector1 Production | 終了 |
+| 2026年11月29日 | [TOKYO MX2『きらめき放送局』EDテーマオーディション](https://music-audition.net/audition/20870/) | きらめき放送局（Mudia投票審査） | 本日締切 |
 | 2026年11月30日 | [Battle de egg 2027](https://www.city.kobe.lg.jp/a36708/698107622889.html) | 神戸市／Battle de egg実行委員会 | 受付中 |
 | 2026年11月30日 | [DJHAKK カラオケ好き歌手オーディション](https://music-audition.net/audition/20830/) | DJHAKK | 受付中 |
 | 2026年11月30日 | [STPR BOYS AUDITION](https://boys.stpr.com/) | 株式会社STPR | 受付中 |
@@ -210,8 +210,12 @@
 | 2027年5月10日 | [第25回 講談社ラノベ文庫新人賞](https://lanove.kodansha.co.jp/award/) | 株式会社講談社 | 受付中 |
 | 2027年5月31日 | [第24回小説ショコラ新人賞](https://koubo.jp/contest/401149) | 株式会社心交社 | 受付中 |
 | 2027年5月31日 | [第3回永井荷風新人賞](https://koubo.jp/contest/402701) | 永井荷風文学賞実行委員会（市川市・三田文学会） | 受付中 |
+
+| 2027年5月31日 | [「5分後に意外な結末」大賞ノベルアップ＋部門2027](https://koubo.jp/contest/411709) | 株式会社Gakken／ノベルアップ＋／株式会社ホビージャパン | 募集開始前（12/1開始） |
+
 ## AIクリエイター
 
+| 2027年1月3日 | [CapCut AI紅白合戦](https://videosalon.jp/news/capcut-ai-kohakukassen/) | CapCut | 受付中 |
 | 2027年1月18日 | [YouCam Muse AI MVコンテスト](https://koubo.jp/article/142102) | パーフェクト株式会社 | 受付中 |
 | 締切 | 案件名 | 主催 | 状態 |
 |---|---|---|---|
@@ -247,6 +251,7 @@
 | 2027年1月10日 | [Steam Next Fest（2027年2月回）参加登録](https://www.morihara-digital.com/blog/steam-next-fest-february-2027-developer-guide.html) | Valve | 受付中 |
 | 2027年1月11日 | [第5回 Board Game Japanカップ](https://prtimes.jp/main/html/rd/p/000000010.000114684.html) | 特定非営利活動法人Board Game Japan | 受付中 |
 | 2027年1月15日 | [Gamescom Latam 2027／BIG Festival インディーゲーム作品募集](https://gamesbeat.com/gamescom-latam-opens-speaker-call-and-free-indie-game-submissions-for-2027/) | Gamescom Latam（Koelnmesse、Omelete Company、BIG Festival、Game共催） | 受付中 |
+| 2027年1月20日 | [Rogue Bots 2027](https://www.themidnightgamers.com/) | The Midnight Gamers | 受付中 |
 | 2027年1月31日 | [BitSummit 2027 一般出展エントリー（BitSummit Official Indie Selection）](https://bitsummit.org/submission-faq-jpn/) | BitSummit実行委員会（一般社団法人日本インディペンデント・ゲーム協会） | 受付中 |
 | 2027年3月15日 | [SQUARE ENIX GAME CONTEST 2026](https://gc2026.jp.square-enix.com/) | 株式会社スクウェア・エニックス | 募集開始前（12/15開始） |
 | 先着順（定員160枠） | [大阪ゲームダンジョン2（一般出展）](https://tokyogamedungeon.com/) | ゲームダンジョン事務局 | 終了 |
@@ -329,6 +334,7 @@
 | 2026年12月25日 | [55周年GOGO！クイズに答えてハワイ旅行キャンペーン](https://www.nishikawa-store.com/pages/muatsu55-gogo) | 昭和西川株式会社 | 受付中 |
 | 2026年12月25日 | [Nagoya Screen JAM 名古屋未来映像コンテスト2026](https://koubo.jp/contest/409630) | 名古屋市文化振興事業団／名古屋未来映像コンテスト製作委員会 | 受付中 |
 | 2026年12月25日 | [西新宿クリスマスフォトコンテスト（FUN MORE TIME SHINJUKU 2026）](https://tokyocameraclub.com/funmoretimeshinjuku/contest2026/) | FUN MORE TIME SHINJUKU実行委員会／東京カメラ部 | 受付中 |
+| 2026年12月27日 | [島村楽器 Happy Music Holidays 2026 #がっきのツリー投稿キャンペーン](https://www.shimamura.co.jp/update/shops/toyokawa/accessories/110088/) | 島村楽器 | 受付中 |
 | 2026年12月31日 | [ツクルヒトタチ博 in 大阪市中央公会堂2027 メインビジュアル募集](https://koubo.jp/contest/394418) | EGGNWORKS | 受付中 |
 | 2027年1月1日 | [第7回SDGs「誰ひとり取り残さない」小論文／イラスト／AIコンテスト](https://nogezaka-glocal.com/sdg7/) | 野毛坂グローカル | 受付中 |
 | 2027年1月5日 | [コンテンツ発掘プロジェクト「DOPAMINE」第3期](https://tsk-tv.com/dopamine/) | TSKさんいん中央テレビ | 受付中 |
@@ -352,6 +358,7 @@
 | 2027年1月11日 | [オタク川柳公式キャラクター「猫耳コンテスト」（19代目にゃこ式部）](https://www.575.moe/nekomimi/) | 株式会社インターリンク | 受付中 |
 | 2027年1月24日 | [東京ハンドメイドマルシェ2027春 出展申込](https://tokyo.handmade-marche.jp/) | ハンドメイドマルシェ株式会社 | 受付中 |
 | 2027年1月27日 | [スキスキクラフトフェス 出展者募集](https://sukicra.dcm.style) | DCM株式会社 | 募集開始前（12/14開始予定） |
+| 2027年2月14日 | [みんなでつくる！新アニモの誕生――共創コンテスト](https://www.aniimo.com/ja/newslist/detail/100320) | Pawprint Studio（Aniimo） | 受付中 |
 | 2027年2月28日 | [書店員が選ぶ絵本新人賞2027](https://ehon.yomiuri.co.jp/) | 株式会社読売新聞東京本社、株式会社中央公論新社 | 募集開始前（1/1開始） |
 | 2027年3月21日 | [HandMade In Japan Fes 春2027 一般出展受付](https://top.hmj-fes.jp/guide) | Creema | 募集開始前 |
 | 2027年5月 | [講談社絵本新人賞（第48回）](https://cocreco.kodansha.co.jp/ehon/news/award/newcomer/xpw83) | 講談社 | 募集開始前 |
