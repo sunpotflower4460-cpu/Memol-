@@ -1,18 +1,18 @@
 # 応募系まとめ（オーディション・公募・コンテスト・キャンペーン）
 
-これまでに紹介した応募系の案件を、ジャンル別・締切順にまとめた一覧です。全 **401件**、すべて公式ページ等へのリンク付き。
+これまでに紹介した応募系の案件を、ジャンル別・締切順にまとめた一覧です。全 **419件**、すべて公式ページ等へのリンク付き。
 
-状態は **2026年12月10日時点** のものです（受付中 199件／本日締切 5件／募集開始前 6件／継続中 1件／終了 178件／その他 12件）。締切や応募条件は変わることがあるので、応募前にリンク先で最新情報をご確認ください。
+状態は **2026年12月11日時点** のものです（受付中 202件／本日締切 3件／募集開始前 7件／継続中 1件／終了 184件／その他 22件）。締切や応募条件は変わることがあるので、応募前にリンク先で最新情報をご確認ください。
 
 ## ジャンル一覧
 
-- 音楽オーディション・出演者募集（69件）
-- 作曲・楽曲コンペ（25件）
-- 小説・物語（122件）
+- 音楽オーディション・出演者募集（70件）
+- 作曲・楽曲コンペ（26件）
+- 小説・物語（124件）
 - AIクリエイター（24件）
 - インディーゲーム（17件）
-- 懸賞・キャンペーン・その他（94件）
-- キャラクター（50件）
+- 懸賞・キャンペーン・その他（98件）
+- キャラクター（60件）
 
 
 ## 音楽オーディション・出演者募集
@@ -61,10 +61,10 @@
 | 2026年12月6日 | [つんく♂完全プロデュース 「新グループ！」オーディション](https://music-audition.net/audition/20908/) | TNX株式会社 | 終了 |
 | 2026年12月7日 | [「exPoP!!!!! vol.190」ステージ出演オーディション](https://www.tunecore.co.jp/amp/news/720) | TuneCore Japan／NiEW | 終了 |
 | 2026年12月8日 | [THINKR AUDITION 2026](https://panora.tokyo/archives/163506) | 株式会社THINKR | 終了 |
-| 2026年12月10日 | [1分で簡単応募！Youtubeボーカルオーディション2026](https://music-audition.net/audition/12585/) | ArtPoolRecords（バミリ株式会社） | 本日締切 |
-| 2026年12月10日 | [DJHAKK 想いを歌にするボーカルオーディション](https://music-audition.net/audition/20906/) | DJHAKK | 本日締切 |
-| 2026年12月11日 | [VTuberオリジナル曲獲得オーディション「おりそんV8」](https://prtimes.jp/main/html/rd/p/000001446.000056982.html) | 株式会社ドワンゴ（ニコニコ） | 受付中 |
-| 2026年12月11日 | [SONORRA TENNOZ PLAYERS SHOWCASE](https://compe.japandesign.ne.jp/terrada-sonorra-tennoz-ps-2026/) | 寺田倉庫株式会社 | 受付中 |
+| 2026年12月10日 | [1分で簡単応募！Youtubeボーカルオーディション2026](https://music-audition.net/audition/12585/) | ArtPoolRecords（バミリ株式会社） | 終了 |
+| 2026年12月10日 | [DJHAKK 想いを歌にするボーカルオーディション](https://music-audition.net/audition/20906/) | DJHAKK | 終了 |
+| 2026年12月11日 | [VTuberオリジナル曲獲得オーディション「おりそんV8」](https://prtimes.jp/main/html/rd/p/000001446.000056982.html) | 株式会社ドワンゴ（ニコニコ） | 本日締切 |
+| 2026年12月11日 | [SONORRA TENNOZ PLAYERS SHOWCASE](https://compe.japandesign.ne.jp/terrada-sonorra-tennoz-ps-2026/) | 寺田倉庫株式会社 | 本日締切 |
 | 2026年12月14日 | [Xector1 オリジナル楽曲デビューオーディション2026](https://music-audition.net/audition/20941/) | Xector1 Production | 受付中 |
 | 2026年12月19日 | [吉野町音楽空間 Vol.10 出演者募集](https://yoshinoplaza.jp/category/pickup) | 横浜市吉野町市民プラザ | 受付中 |
 | 2026年12月20日 | [ギター・マガジン 第11回 誌上ギター・コンテスト（Guitar Magazine Championship vol.11）](https://soundalliance.jp/support_news) | リットーミュージック（ギター・マガジン編集部） | 受付中 |
@@ -90,6 +90,7 @@
 | 随時募集 | [REIWA JAPAN NEO 新人デビューオーディション](https://music-audition.net/audition/20199/) | レイワジャパン・ネオ（レイワジャパン） | 受付中 |
 | 随時募集 | [avion records オーディション](https://music-audition.net/audition/8368/) | avion records | 受付中 |
 ## 作曲・楽曲コンペ
+| 2027年1月15日 | [令和9年度 JBA下谷賞](http://koubo.jp/contest/415075) | 公益社団法人日本吹奏楽指導者協会 | 受付中 |
 | 2027年4月1日 | [第13回日本国際合唱作曲コンクール（ICCC Japan 2027）](https://icccj.icot.or.jp/jp/) | 一般社団法人 東京国際合唱機構 | 受付中 |
 
 | 2026年12月1日 | [IHS国際ホルン作曲コンクール2026](https://hornsociety.org/programs/awards-and-competitions/composition-contest) | International Horn Society（国際ホルン協会） | 終了 |
@@ -103,7 +104,7 @@
 | 2026年11月30日 | [名古屋市音楽プラザ 音楽サロンBGM用音源募集（2026年度）](https://nagoya-shimin.hall-info.jp/plaza/) | 名古屋市音楽プラザ | 終了 |
 | 2026年11月30日 | [FEAT CONTEST 2026](https://www.iseshimaart.com/post/feat-contest-2026-kurogo-original-vocal-song-collaboration-ja) | KUROGO株式会社（FEAT） | 終了 |
 | 2026年12月4日 | [第37回 新唄大賞](https://www.rokinawa.co.jp/all/20230) | 株式会社ラジオ沖縄 | 終了 |
-| 2026年12月11日 | [第35回 サウンズコンテスト ON THE COMPUTER](https://compe.japandesign.ne.jp/oisa-sounds-2026/) | 大分県情報サービス産業協会 | 受付中 |
+| 2026年12月11日 | [第35回 サウンズコンテスト ON THE COMPUTER](https://compe.japandesign.ne.jp/oisa-sounds-2026/) | 大分県情報サービス産業協会 | 本日締切 |
 | 2026年12月14日 | [初音ミク「マジカルミライ 2027」楽曲コンテスト](https://magicalmirai.com/2027/music-contest/) | クリプトン・フューチャー・メディア株式会社 | 受付中 |
 | 2026年12月15日 | [Pegasus: The Orchestra 2nd International Call for Works](https://secure.givelively.org/event/pegasus-the-orchestra-inc/pegasus-the-orchestra-2nd-international-call-for-works) | Pegasus: The Orchestra（米国・ニューヨーク） | 受付中 |
 | 2026年12月25日 | [第41回 藤田まさと記念 新作歌謡作品コンクール「作曲部門」](http://koubo.jp/contest/414712) | 日本音楽著作家連合 | 受付中 |
@@ -120,10 +121,11 @@
 | 随時募集 | [B ZONE 次世代クリエイター募集](https://music-audition.net/audition/20296/) | B ZONE | 受付中 |
 
 ## 小説・物語
+| 2027年1月17日 | [超超短編小説祭](https://koubo.jp/contest/415901) | CreativeMap株式会社（小説投稿サイトソリスピア） | 募集開始前 |
 | 2027年1月21日 | [冬の童話祭2027](https://blog.syosetu.com/article/view/article_id/5315/) | 株式会社ヒナプロジェクト（小説家になろう） | 受付中 |
 | 締切 | 案件名 | 主催 | 状態 |
 |---|---|---|---|
-| 2026年12月10日 | [第43回 太宰治賞](https://www.chikumashobo.co.jp/dazai/article/111350/) | 筑摩書房・三鷹市 | 本日締切 |
+| 2026年12月10日 | [第43回 太宰治賞](https://www.chikumashobo.co.jp/dazai/article/111350/) | 筑摩書房・三鷹市 | 終了 |
 
 | 2026年10月31日 | [第70回 群像新人文学賞](https://gunzou.kodansha.co.jp/awards) | 講談社 | 終了 |
 | 2026年10月31日 | [第37回 鮎川哲也賞](https://www.tsogen.co.jp/award/ayukawa/) | 東京創元社 | 終了 |
@@ -224,6 +226,7 @@
 | 2027年2月28日 | [第7回 HJ小説大賞 後期（ノベルアップ＋部門）](https://novelup.plus/) | 株式会社ホビージャパン | 受付中 |
 | 2027年2月28日 | [ジャンプTOONマンガ原作者大賞](https://jumptoon-next.com/lp/gensaku/1) | 株式会社集英社 | 受付中 |
 | 2027年2月28日 | [Caita 冬の季節賞](https://caita.ai/award/2026-winter-december) | カイタ株式会社 | 受付中 |
+| 2027年2月28日 | [第3回Ruhuna小説大賞](https://koubo.jp/contest/415504) | 株式会社MUGENUP／ムーンライトノベルズ（株式会社ヒナプロジェクト） | 受付中 |
 | 2027年3月31日 | [第10回 人間座「田畑実 戯曲賞」](https://koubo.jp/contest/405472) | 劇団人間座 | 受付中 |
 | 2027年3月31日 | [第40回 小説すばる新人賞](http://syousetsu-subaru.shueisha.co.jp/sinjinsyo/) | 株式会社集英社 | 受付中 |
 | 2027年3月31日 | [第64回 文藝賞](https://compe.japandesign.ne.jp/kawade-bungei-2027/?rf=cw) | 株式会社河出書房新社 | 受付中 |
@@ -299,7 +302,7 @@
 
 | 締切 | 案件名 | 主催 | 状態 |
 |---|---|---|---|
-| 2026年12月10日 | [さかにゅー 読者プレゼント（12月）](https://sakai-news.jp/saka-ambasader-20240925-pr/20261106_a054_padopure) | さかにゅー | 本日締切 |
+| 2026年12月10日 | [さかにゅー 読者プレゼント（12月）](https://sakai-news.jp/saka-ambasader-20240925-pr/20261106_a054_padopure) | さかにゅー | 終了 |
 | 2026年11月1日 | [DJI POWER JAPAN プレゼントキャンペーン](https://koubo.jp/contest/395349) | DJI POWER JAPAN | 終了 |
 | 2026年11月6日 | [PlayStation Partner Awards 2026 ユーザー投票（INDEPENDENT CREATORS' AWARD）](https://www.playstation.com/ja-jp/local/events/playstation-awards/vote/) | ソニー・インタラクティブエンタテインメント | 終了 |
 | 2026年11月7日 | [nippn創立130周年記念キャンペーン](https://nippn130th.jp/) | 株式会社ニップン | 終了 |
@@ -365,16 +368,18 @@
 | 2026年12月4日 | [ゼンハイザー HD 480 PRO／IE 100 PRO Wireless プレゼント](https://kensho-techo.hibibako.com/c/sennheiser-hd480pro-ie100pro-202612) | ゼンハイザー（Sennheiser Japan） | 終了 |
 | 2026年12月6日 | [ハンディークリーナープレゼントキャンペーン](https://koubo.jp/contest/416366) | エレコム株式会社 | 終了 |
 | 2026年12月7日 | [ミライハウス×カモンハウス 創業祭キャンペーン](https://mirai.housefoods.jp/) | ハウス食品 | 終了 |
-| 2026年12月10日 | [パール金属クリスマスプレゼントキャンペーン](https://koubo.jp/contest/420377) | パール金属 | 本日締切 |
+| 2026年12月10日 | [パール金属クリスマスプレゼントキャンペーン](https://koubo.jp/contest/420377) | パール金属 | 終了 |
 | 2026年12月13日 | [純金ボール プレゼントキャンペーン](http://koubo.jp/contest/411552) | 株式会社光・彩 | 受付中 |
 | 2026年12月14日 | [エクス新製品リリース記念キャンペーン](https://www.seisankanri.net) | 株式会社エクス | 受付中 |
 | 2026年12月15日 | [JA柳川 12月のクイズ](https://koubo.jp/contest/410886) | JA柳川 | 受付中 |
 | 2026年12月15日 | [きょうと府民だより クイズ＆プレゼント（2026年12月）](http://koubo.jp/contest/414646) | 京都府 | 受付中 |
+| 2026年12月15日 | [埼玉県広報紙「彩の国だより」令和8年12月号 クイズ＆プレゼント](https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p12.html) | 埼玉県 | 受付中 |
 | 2026年12月18日 | [「台北も高雄も！選べる台湾旅キャンペーン」](https://koubo.jp/contest/420159) | Jetstar_Japan（ジェットスター・ジャパン） | 受付中 |
 | 2026年12月20日 | [2026年「でんき保安」初冬号のクイズ](https://koubo.jp/contest/399105) | 一般財団法人北海道電気保安協会 | 受付中 |
 | 2026年12月20日 | [きのこde大喜利「サンタさんの健康の悩み」](http://koubo.jp/contest/413726) | ホクト株式会社（きのこらぼ） | 受付中 |
 | 2026年12月21日 | [第21回 四季のあが町 写真コンテスト](https://koubo.jp/contest/410686) | 阿賀町、阿賀町教育委員会 | 受付中 |
 | 2026年12月22日 | [くらしの安心＆ウェルビーイングキャンペーン](https://koubo.jp/contest/400597) | 住友生命保険相互会社 | 受付中 |
+| 2026年12月23日 | [FMVまいにち雑学クイズ 2026年12月度キャンペーン](https://koubo.jp/contest/416409) | 富士通クライアントコンピューティング株式会社 | 受付中 |
 | 2026年12月24日 | [HUIONイラストコンテスト2026](https://koubo.jp/contest/396960) | ART street（株式会社MediBang） | 受付中 |
 | 2026年12月25日 | [55周年GOGO！クイズに答えてハワイ旅行キャンペーン](https://www.nishikawa-store.com/pages/muatsu55-gogo) | 昭和西川株式会社 | 受付中 |
 | 2026年12月25日 | [Nagoya Screen JAM 名古屋未来映像コンテスト2026](https://koubo.jp/contest/409630) | 名古屋市文化振興事業団／名古屋未来映像コンテスト製作委員会 | 受付中 |
@@ -383,11 +388,13 @@
 | 2026年12月31日 | [ツクルヒトタチ博 in 大阪市中央公会堂2027 メインビジュアル募集](https://koubo.jp/contest/394418) | EGGNWORKS | 受付中 |
 | 2026年12月31日 | [第2弾「TDYリモデルテラス」を見てオリジナルグッズをもらおうキャンペーン](http://koubo.jp/contest/413661) | TOTO株式会社、DAIKEN株式会社、YKK AP株式会社 | 受付中 |
 | 2026年12月31日 | [ゴルフダイジェスト・オンライン×Sansan クイズキャンペーン（2026年12月分）](https://www.golfdigest.co.jp/special/discover/sansan/2026/quiz/12/) | Sansan株式会社（ゴルフダイジェスト・オンライン） | 受付中 |
+| 2026年12月31日 | [伯方の塩 12月クイズdeプレゼントキャンペーン](https://koubo.jp/contest/420768) | 伯方塩業株式会社 | 受付中 |
 | 2027年1月1日 | [第7回SDGs「誰ひとり取り残さない」小論文／イラスト／AIコンテスト](https://nogezaka-glocal.com/sdg7/) | 野毛坂グローカル | 受付中 |
 | 2027年1月5日 | [コンテンツ発掘プロジェクト「DOPAMINE」第3期](https://tsk-tv.com/dopamine/) | TSKさんいん中央テレビ | 受付中 |
 | 2027年1月8日 | [OITA DIGITAL CONTENTS AWARD 2026](https://oden.pref.oita.jp/topics/oita-digital-contents-award-2026/) | 大分県デジタルコンテンツ産業振興協議会 | 受付中 |
 | 2027年1月11日 | [換気の日クイズプレゼント2026](https://tvkensyo.com/kankinohi-quiz/) | 一般社団法人 日本電機工業会（JEMA） | 受付中 |
 | 2027年1月11日 | [テレビ大阪ネクストIPプロジェクト（第3弾）](https://koubo.jp/contest/411873) | テレビ大阪株式会社 | 受付中 |
+| 2027年1月11日 | [マグマシティアワード2026 一般投票キャンペーン](http://koubo.jp/article/148807) | 鹿児島市 | 受付中 |
 | 2027年1月13日 | [メルカリ「やさしいメル﨑」キャンペーン](https://jp-news.mercari.com/info/55830) | 株式会社メルカリ | 受付中 |
 | 2027年1月17日 | [日本エレベーター協会 エレベーターの日 キャンペーンアンケート](https://www.n-elekyo.or.jp/campaign/index.html) | 日本エレベーター協会 | 受付中 |
 | 2027年1月20日 | [しゅふＪＯＢプレゼンツ しゅふ川柳2027](https://part.shufu-job.jp/news/survey/18926/) | 株式会社ビースタイル メディア | 受付中 |
