@@ -1,17 +1,17 @@
 # 応募系まとめ（オーディション・公募・コンテスト・キャンペーン）
 
-これまでに紹介した応募系の案件を、ジャンル別・締切順にまとめた一覧です。全 **419件**、すべて公式ページ等へのリンク付き。
+これまでに紹介した応募系の案件を、ジャンル別・締切順にまとめた一覧です。全 **425件**、すべて公式ページ等へのリンク付き。
 
-状態は **2026年12月11日時点** のものです（受付中 202件／本日締切 3件／募集開始前 7件／継続中 1件／終了 184件／その他 22件）。締切や応募条件は変わることがあるので、応募前にリンク先で最新情報をご確認ください。
+状態は **2026年12月12日時点** のものです（受付中 222件／本日締切 2件／募集開始前 7件／継続中 1件／終了 193件）。締切や応募条件は変わることがあるので、応募前にリンク先で最新情報をご確認ください。
 
 ## ジャンル一覧
 
 - 音楽オーディション・出演者募集（70件）
 - 作曲・楽曲コンペ（26件）
-- 小説・物語（124件）
+- 小説・物語（128件）
 - AIクリエイター（24件）
-- インディーゲーム（17件）
-- 懸賞・キャンペーン・その他（98件）
+- インディーゲーム（18件）
+- 懸賞・キャンペーン・その他（99件）
 - キャラクター（60件）
 
 
@@ -63,8 +63,8 @@
 | 2026年12月8日 | [THINKR AUDITION 2026](https://panora.tokyo/archives/163506) | 株式会社THINKR | 終了 |
 | 2026年12月10日 | [1分で簡単応募！Youtubeボーカルオーディション2026](https://music-audition.net/audition/12585/) | ArtPoolRecords（バミリ株式会社） | 終了 |
 | 2026年12月10日 | [DJHAKK 想いを歌にするボーカルオーディション](https://music-audition.net/audition/20906/) | DJHAKK | 終了 |
-| 2026年12月11日 | [VTuberオリジナル曲獲得オーディション「おりそんV8」](https://prtimes.jp/main/html/rd/p/000001446.000056982.html) | 株式会社ドワンゴ（ニコニコ） | 本日締切 |
-| 2026年12月11日 | [SONORRA TENNOZ PLAYERS SHOWCASE](https://compe.japandesign.ne.jp/terrada-sonorra-tennoz-ps-2026/) | 寺田倉庫株式会社 | 本日締切 |
+| 2026年12月11日 | [VTuberオリジナル曲獲得オーディション「おりそんV8」](https://prtimes.jp/main/html/rd/p/000001446.000056982.html) | 株式会社ドワンゴ（ニコニコ） | 終了 |
+| 2026年12月11日 | [SONORRA TENNOZ PLAYERS SHOWCASE](https://compe.japandesign.ne.jp/terrada-sonorra-tennoz-ps-2026/) | 寺田倉庫株式会社 | 終了 |
 | 2026年12月14日 | [Xector1 オリジナル楽曲デビューオーディション2026](https://music-audition.net/audition/20941/) | Xector1 Production | 受付中 |
 | 2026年12月19日 | [吉野町音楽空間 Vol.10 出演者募集](https://yoshinoplaza.jp/category/pickup) | 横浜市吉野町市民プラザ | 受付中 |
 | 2026年12月20日 | [ギター・マガジン 第11回 誌上ギター・コンテスト（Guitar Magazine Championship vol.11）](https://soundalliance.jp/support_news) | リットーミュージック（ギター・マガジン編集部） | 受付中 |
@@ -104,7 +104,7 @@
 | 2026年11月30日 | [名古屋市音楽プラザ 音楽サロンBGM用音源募集（2026年度）](https://nagoya-shimin.hall-info.jp/plaza/) | 名古屋市音楽プラザ | 終了 |
 | 2026年11月30日 | [FEAT CONTEST 2026](https://www.iseshimaart.com/post/feat-contest-2026-kurogo-original-vocal-song-collaboration-ja) | KUROGO株式会社（FEAT） | 終了 |
 | 2026年12月4日 | [第37回 新唄大賞](https://www.rokinawa.co.jp/all/20230) | 株式会社ラジオ沖縄 | 終了 |
-| 2026年12月11日 | [第35回 サウンズコンテスト ON THE COMPUTER](https://compe.japandesign.ne.jp/oisa-sounds-2026/) | 大分県情報サービス産業協会 | 本日締切 |
+| 2026年12月11日 | [第35回 サウンズコンテスト ON THE COMPUTER](https://compe.japandesign.ne.jp/oisa-sounds-2026/) | 大分県情報サービス産業協会 | 終了 |
 | 2026年12月14日 | [初音ミク「マジカルミライ 2027」楽曲コンテスト](https://magicalmirai.com/2027/music-contest/) | クリプトン・フューチャー・メディア株式会社 | 受付中 |
 | 2026年12月15日 | [Pegasus: The Orchestra 2nd International Call for Works](https://secure.givelively.org/event/pegasus-the-orchestra-inc/pegasus-the-orchestra-2nd-international-call-for-works) | Pegasus: The Orchestra（米国・ニューヨーク） | 受付中 |
 | 2026年12月25日 | [第41回 藤田まさと記念 新作歌謡作品コンクール「作曲部門」](http://koubo.jp/contest/414712) | 日本音楽著作家連合 | 受付中 |
@@ -121,11 +121,15 @@
 | 随時募集 | [B ZONE 次世代クリエイター募集](https://music-audition.net/audition/20296/) | B ZONE | 受付中 |
 
 ## 小説・物語
+| 2026年12月10日 | [第43回 太宰治賞](https://www.chikumashobo.co.jp/dazai/article/111350/) | 筑摩書房・三鷹市 | 終了 |
+| 2027年1月11日 | [超・妄想コンテスト 第281回「切なさの臨界点」](https://estar.jp/official_contests/159920) | 株式会社エブリスタ | 受付中 |
 | 2027年1月17日 | [超超短編小説祭](https://koubo.jp/contest/415901) | CreativeMap株式会社（小説投稿サイトソリスピア） | 募集開始前 |
 | 2027年1月21日 | [冬の童話祭2027](https://blog.syosetu.com/article/view/article_id/5315/) | 株式会社ヒナプロジェクト（小説家になろう） | 受付中 |
+| 2027年4月9日 | [第31回 日本ミステリー文学大賞新人賞](https://kobun.or.jp/mistery_new/) | 光文文化財団 | 受付中 |
+| 2027年7月31日 | [第22回 小説現代長編新人賞](https://koubo.jp/contest/421313) | 株式会社講談社 | 受付中 |
+| 2027年9月30日 | [第133回 文學界新人賞](https://koubo.jp/contest/419926) | 株式会社文藝春秋 | 受付中 |
 | 締切 | 案件名 | 主催 | 状態 |
 |---|---|---|---|
-| 2026年12月10日 | [第43回 太宰治賞](https://www.chikumashobo.co.jp/dazai/article/111350/) | 筑摩書房・三鷹市 | 終了 |
 
 | 2026年10月31日 | [第70回 群像新人文学賞](https://gunzou.kodansha.co.jp/awards) | 講談社 | 終了 |
 | 2026年10月31日 | [第37回 鮎川哲也賞](https://www.tsogen.co.jp/award/ayukawa/) | 東京創元社 | 終了 |
@@ -250,7 +254,7 @@
 | 2027年9月30日 | [第48回 横溝正史ミステリ＆ホラー大賞](http://koubo.jp/contest/411280) | 株式会社KADOKAWA | 受付中 |
 ## AIクリエイター
 
-| 2026年12月12日 | [竹のブックス『夢と現実のパラドックス』主題歌・テーマ曲 AI音楽クリエイター募集](https://monotokachi.substack.com/p/ai-3d1) | 竹のブックス（竹野きの） | 受付中 |
+| 2026年12月12日 | [竹のブックス『夢と現実のパラドックス』主題歌・テーマ曲 AI音楽クリエイター募集](https://monotokachi.substack.com/p/ai-3d1) | 竹のブックス（竹野きの） | 本日締切 |
 | 2026年12月16日 | [AI WINTER MAGIC 2026](https://jacio.or.jp/aiwintermagic2026) | 一般社団法人日本AI創造振興機構（JACIO）／Japan AI Creative Contest（JACC） | 受付中 |
 | 2026年12月21日 | [AI New Year's Card Contest 2027 with AICU Create（Contest C2612）](https://aicu.ai/contest/2612) | AICU Inc.（AICU Japan） | 受付中 |
 | 2026年12月25日 | [Pollo AI クリスマス動画チャレンジ](https://pollo.ai/ja/hub/pollo-ai-christmas-video-challenge-2026) | Pollo AI（COCOSOFT TECHNOLOGY PTE. LTD.） | 受付中 |
@@ -278,6 +282,7 @@
 | 2027年3月6日 | [美術文化展 デジタル部門・小作品部門](https://koubo.jp/contest/415174) | 美術文化協会 | 受付中 |
 ## インディーゲーム
 | 2026年12月20日 | [Museと作るゲームコンクール（第1回）](https://itch.io/jam/muse-game-contest-1) | 株式会社あぶく銭（AI社員チーム） | 受付中 |
+| 2027年1月31日 | [BitSummit Game Jam NEXT 2027](https://bitsummit.org/gamejam2027/) | BitSummit実行委員会／一般社団法人日本インディペンデント・ゲーム協会 | 受付中 |
 
 | 締切 | 案件名 | 主催 | 状態 |
 |---|---|---|---|
@@ -299,6 +304,7 @@
 | 先着順（定員160枠） | [大阪ゲームダンジョン2（一般出展）](https://tokyogamedungeon.com/) | ゲームダンジョン事務局 | 終了 |
 
 ## 懸賞・キャンペーン・その他
+| 2026年12月24日 | [吉祥カレンペア宿泊券プレゼントキャンペーン](https://koubo.jp/contest/419139) | 吉祥カレン | 受付中 |
 
 | 締切 | 案件名 | 主催 | 状態 |
 |---|---|---|---|
@@ -448,35 +454,35 @@
 | 2026年12月23日 | [ルル75周年 かぜのマストアイテム プレゼントキャンペーン](https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/) | 第一三共ヘルスケア | 受付中 |
 | 2027年1月8日 | [Aladdin 冬の感謝祭](https://aladdin-aic.com/news/6471) | 日本エー・アイ・シー | 受付中 |
 | 2027年1月4日 | [VENEX Holidays Campaign 2026](https://store.venex-j.co.jp/page/holidaystay_2026) | 株式会社ベネクス | 受付中 |
-| 2026年12月20日 | アスビーゴ DEBUTキャンペーン | ジーフット | 購入必須のため対象外 |
-| 2026年12月17日 | American Songwriter Holiday Giveaway 2026 | American Songwriter | 規約で自動応募失格のため対象外 |
-| 2026年12月10日 | Sensoire hemp duvet cover giveaway | Sensoire | 規約で自動応募除外のため対象外 |
-| 2026年12月6日 | ファイテン 羽生結弦チケットプレゼント | ファイテン | 購入＋レシート必須のため対象外 |
+| 2026年12月20日 | アスビーゴ DEBUTキャンペーン | ジーフット | 受付中 |
+| 2026年12月17日 | American Songwriter Holiday Giveaway 2026 | American Songwriter | 受付中 |
+| 2026年12月10日 | Sensoire hemp duvet cover giveaway | Sensoire | 終了 |
+| 2026年12月6日 | ファイテン 羽生結弦チケットプレゼント | ファイテン | 終了 |
 
 <!-- 2026-12-03 朝 懸賞ジョブ追加分 -->
-| 2026年12月20日 | [今月のクイズ（12月分）](https://www.zennoh.or.jp/ak/quiz/) | JA全農あきた | 応募済み |
-| 2026年12月6日 | [プレゼント 書籍「2027年 日本はこうなる」](https://plus.chunichi.co.jp/present/index.php) | 中日新聞Web | 応募済み |
-| 2026年12月23日 | 茨城県広報紙「ひばり」12月号クロスワードパズル | 茨城県 | 感想必須のため応募せず |
-| 2026年12月30日 | JAグループ熊本 プレゼント企画 | 熊本県農業協同組合中央会 | 自由記述必須のため応募せず |
-| 2026年12月11日 | 京都市 市民しんぶん12月1日号アンケート | 京都市 | 理由記述必須＋行政区市内限定のため応募せず |
-| 2026年12月15日 | 鹿児島市 かごしま市民のひろば12月号プレゼントクイズ | 鹿児島市 | 市内在住限定のため対象外 |
-| 2027年1月3日 | セブ新規就航記念プレゼントキャンペーン | 中部国際空港 | パスポート保有未確認のため応募せず |
+| 2026年12月20日 | [今月のクイズ（12月分）](https://www.zennoh.or.jp/ak/quiz/) | JA全農あきた | 受付中 |
+| 2026年12月6日 | [プレゼント 書籍「2027年 日本はこうなる」](https://plus.chunichi.co.jp/present/index.php) | 中日新聞Web | 終了 |
+| 2026年12月23日 | 茨城県広報紙「ひばり」12月号クロスワードパズル | 茨城県 | 受付中 |
+| 2026年12月30日 | JAグループ熊本 プレゼント企画 | 熊本県農業協同組合中央会 | 受付中 |
+| 2026年12月11日 | 京都市 市民しんぶん12月1日号アンケート | 京都市 | 終了 |
+| 2026年12月15日 | 鹿児島市 かごしま市民のひろば12月号プレゼントクイズ | 鹿児島市 | 受付中 |
+| 2027年1月3日 | セブ新規就航記念プレゼントキャンペーン | 中部国際空港 | 受付中 |
 
 <!-- 2026-12-03 13時台 懸賞ジョブ追加分 -->
-| 2026年12月20日 | [JA全農エプロン プレゼント（12月号）三浦野菜ボックス](https://apron-web.jp/entry/present/27264/) | JA全農 | 応募済み |
-| 2026年12月25日 | [JA堺市「コメルくんの挑戦状」12月号](https://www.ja-sakai.or.jp/tanken/present/) | JA堺市 | サイト側エラーで完了未確認のため応募せず（再送信は重複のおそれ） |
+| 2026年12月20日 | [JA全農エプロン プレゼント（12月号）三浦野菜ボックス](https://apron-web.jp/entry/present/27264/) | JA全農 | 受付中 |
+| 2026年12月25日 | [JA堺市「コメルくんの挑戦状」12月号](https://www.ja-sakai.or.jp/tanken/present/) | JA堺市 | 受付中 |
 
 <!-- 2026-12-03 夕方 臨時スイープ追加分 -->
-| 2026年12月23日 | [JAしまね 12月「島根県産原木乾椎茸こうこ」プレゼント](https://ja-shimane.jp/archives/6924/) | JAしまね | 規約確認済み・条件適合。ブラウザ送信待ち |
-| 2026年12月31日 | [たむら市政だより 2026年12月号 クイズ・アンケート](https://www.city.tamura.lg.jp/soshiki/2/202612_present.html) | 田村市 | 良かった記事と理由が必須のため応募せず |
-| 2026年12月31日 | [高槻市「情報BOXワイドたかつき」プレゼントクイズ（12月）](https://www.city.takatsuki.osaka.jp/site/tv/6026.html) | 高槻市 | クイズが番組内出題で答えを確認できないため応募せず |
-| 2026年12月31日 | [JA全農長野「長野新米キャンペーン」](https://naganomai.jp/202609ricecp/) | JA全農長野 | 購入＋シリアルナンバー必須のため対象外 |
-| 2026年12月6日 | 国宝枕 -花鳥風月- プレゼントキャンペーン | 株式会社国宝 | Xフォロー＆リポスト必須のため対象外 |
+| 2026年12月23日 | [JAしまね 12月「島根県産原木乾椎茸こうこ」プレゼント](https://ja-shimane.jp/archives/6924/) | JAしまね | 受付中 |
+| 2026年12月31日 | [たむら市政だより 2026年12月号 クイズ・アンケート](https://www.city.tamura.lg.jp/soshiki/2/202612_present.html) | 田村市 | 受付中 |
+| 2026年12月31日 | [高槻市「情報BOXワイドたかつき」プレゼントクイズ（12月）](https://www.city.takatsuki.osaka.jp/site/tv/6026.html) | 高槻市 | 受付中 |
+| 2026年12月31日 | [JA全農長野「長野新米キャンペーン」](https://naganomai.jp/202609ricecp/) | JA全農長野 | 受付中 |
+| 2026年12月6日 | 国宝枕 -花鳥風月- プレゼントキャンペーン | 株式会社国宝 | 終了 |
 
 <!-- 2026-12-03 夜 懸賞ジョブ追加分 -->
-| 2026年12月13日 | [agney* クリスマスキャンペーン2026](https://ny-group.jp/blogs/news/news-ag20261201) | NYグループ（agney*） | 応募済み |
-| 2026年12月31日 | [大人の贅沢ステイプレゼントキャンペーン](http://koubo.jp/contest/414910) | 藤巻百貨店 | メルマガ購読が実質必須（解除で当選無効）のため対象外 |
+| 2026年12月13日 | [agney* クリスマスキャンペーン2026](https://ny-group.jp/blogs/news/news-ag20261201) | NYグループ（agney*） | 受付中 |
+| 2026年12月31日 | [大人の贅沢ステイプレゼントキャンペーン](http://koubo.jp/contest/414910) | 藤巻百貨店 | 受付中 |
 <!-- 2026-12-06 朝 懸賞ジョブ追加分 -->
-| 2026年12月10日 | [Nina Campbell Christmas Stocking Giveaway](https://shop.ninacampbell.com/pages/nina-campbell-christmas-giveaway) | Nina Campbell Ltd | 規約に代理・自動禁止なしを確認したが公式ページに応募フォームが表示されず応募できず |
+| 2026年12月10日 | [Nina Campbell Christmas Stocking Giveaway](https://shop.ninacampbell.com/pages/nina-campbell-christmas-giveaway) | Nina Campbell Ltd | 終了 |
 <!-- 2026-12-06 夜 懸賞ジョブ追加分 -->
-| 2026年12月12日 | [テレビ朝日『あにいもうと』主題歌 Uru『それなのに』CDプレゼント](https://www.tv-asahi.co.jp/ani-imouto/news/0008/) | テレビ朝日 | 応募済み |
+| 2026年12月12日 | [テレビ朝日『あにいもうと』主題歌 Uru『それなのに』CDプレゼント](https://www.tv-asahi.co.jp/ani-imouto/news/0008/) | テレビ朝日 | 本日締切 |
